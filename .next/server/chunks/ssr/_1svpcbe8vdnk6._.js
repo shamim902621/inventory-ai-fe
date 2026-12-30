@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[50708,a=>{var b=a.i(7997),c=a.i(321);a.s(["default",0,function(){return(0,b.jsx)(c.Workspace,{})}])},28947,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call Workspace() from the server but Workspace is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/components/workspace.tsx","Workspace");a.s(["Workspace",0,b])},321,a=>{var b=a.i(28947);a.n(b)}]})(),26030,function(a){a.n(a.i(50708))}];
+
+//# sourceMappingURL=_1svpcbe8vdnk6._.js.map
